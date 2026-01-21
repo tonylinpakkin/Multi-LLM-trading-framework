@@ -67,7 +67,7 @@
 └──────┬───────┴──────┬───────┴──────┬───────┴──────┬───────┴───────┬───────┘
        │              │              │              │               │
        │         ┌────▼──────────────▼──────────────▼───────────────▼────┐
-       │         │            TOOL NODES (MCP Integration)               │
+       │         │            TOOL NODES                                 │
        │         │  - get_stock_data    - get_fundamentals               │
        │         │  - get_indicators    - get_balance_sheet              │
        │         │  - get_news          - get_cashflow                   │
