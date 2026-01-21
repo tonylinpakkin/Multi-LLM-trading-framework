@@ -5,7 +5,14 @@
 
 ## Features
 
-- **Multi-Agent Architecture**: Specialized agents for market analysis
+- **Multi-Agent Architecture**: Specialized agents for analysis
+
+       - market_report with Market Analyst (price, volume, technicals)
+       - sentiment_report with Social Media Analyst (Reddit, social trends)
+       - news_report with News Analyst (articles, insider activity)
+       - fundamentals_report withFundamentals Analyst (balance sheet, cash flow)
+       - moat_report with Moat Analyst (competitive advantages)
+       
 - **MCP Servers**: Model Context Protocol integration for tool access
 - **Multi-Provider LLMs**: OpenAI, Anthropic, Google, DeepSeek support
 - **RAG Memory**: ChromaDB-based experience retrieval
