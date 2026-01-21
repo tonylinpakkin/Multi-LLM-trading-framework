@@ -1,0 +1,17 @@
+Multi-LLM Trading Platform
+  Copyright 2025 Tony Lin
+  This project includes code derived from TradingAgents:
+    https://github.com/TauricResearch/TradingAgents
+    Copyright 2024-2025 Tauric Research
+    Licensed under the Apache License, Version 2.0
+  Modifications and additions by Tony Lin:
+  - Added a Moat Analyst role to analyse a company’s competitive advantages (e.g., network effects, switching
+    costs, intangibles, cost advantage, efficient scale), back them with
+    financial evidence, and produce a moat rating/report that feeds the
+    downstream research and trading decisions.
+  - Added a valuation analyst role uses tools to pull company fundamentals
+    and financial statements (plus insider activity where available) and
+    produces a detailed fundamentals report with key metrics to inform trading decisions.
+  - Added industry‑specific fundamentals guidance and sector/industry lookup
+  - Expanded provider (i.e. Claude, Gemini and DeepSeek) /embedding handling and Ollama validation
+  - EDGAR MCP (Model Context Protocol) server (i.e. SEC fillings) implementations
